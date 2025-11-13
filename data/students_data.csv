@@ -1,0 +1,11 @@
+student_name,grade,class,region,homework_submitted,quiz_score,quiz_date,upcoming_quiz_date
+Aryan Singh,8,A,North,No,78,2025-11-10,2025-11-15
+Riya Mehta,8,A,North,Yes,92,2025-11-09,2025-11-17
+Priya Sharma,9,B,West,Yes,80,2025-11-10,2025-11-16
+Mohit Jain,8,A,North,No,65,2025-11-11,2025-11-14
+Karan Patel,9,C,East,Yes,70,2025-11-10,2025-11-19
+Neha Gupta,8,A,North,Yes,88,2025-11-09,2025-11-15
+Rajesh Kumar,9,B,West,No,75,2025-11-11,2025-11-16
+Ananya Das,8,A,North,Yes,95,2025-11-10,2025-11-17
+Vikram Singh,9,C,East,Yes,85,2025-11-10,2025-11-18
+Deepak Verma,8,A,North,No,72,2025-11-11,2025-11-14
